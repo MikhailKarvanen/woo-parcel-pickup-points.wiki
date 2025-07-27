@@ -1,1 +1,1 @@
-Plugin provide more delivery options for finnish customers during checkout, such as delivery to the nearest "SmartPost"- parcel locker of to some local pickup point. Plugin uses Posti API to obtain information about nearest parcel pickup points and let customer to choose their favorite. 
+Plugin ables finnish customers to deliver optionally to the nearest "SmartPost"- parcel locker or to the some local pickup point. Script uses Posti API https://developer.posti.fi/ to obtain information about nearest parcel pickup points and let customer to choose their favorite. 
