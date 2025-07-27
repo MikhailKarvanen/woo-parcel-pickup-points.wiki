@@ -1,0 +1,1 @@
+![](https://i.ibb.co/TDQ13Vbj/local-pickup-points-1-1.png)
