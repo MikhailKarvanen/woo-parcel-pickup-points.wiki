@@ -1,1 +1,1 @@
-Plugin let finnish customers to choose preferred shipping method such as "SmartPost" or "local pickup point" during checkout.
+Plugin provide more delivery options for finnish customers during checkout, such as delivery to the nearest "SmartPost"- parcel locker of to some local pickup point. Plugin uses Posti API to obtain information about nearest parcel pickup points and let customer to choose their favorite. 
