@@ -1,0 +1,1 @@
+Plugin let finnish customers to choose preferred shipping method such as "SmartPost" or "local pickup point" during checkout.
