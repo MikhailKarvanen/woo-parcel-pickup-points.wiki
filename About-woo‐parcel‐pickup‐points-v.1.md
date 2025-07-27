@@ -1,2 +1,2 @@
-Flexible Delivery Options for Finnish Customers
+# Flexible Delivery Options for Finnish Customers
 This plugin enables Finnish customers to optionally choose delivery to the nearest SmartPost parcel locker or a local pickup point during checkout. It integrates with the [Posti API](https://developer.posti.fi/) to automatically fetch nearby pickup locations based on the customer's address, allowing them to select their preferred option seamlessly.
